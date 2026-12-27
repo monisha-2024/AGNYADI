@@ -6,7 +6,9 @@ import axios from "axios";
 import { Eye, EyeOff, ShieldCheck } from "lucide-react";
 
 const adminAPI = axios.create({
-  baseURL: "http://localhost:8000/api/",
+  baseURL:
+    import.meta.env.VITE_API_BASE_URL ||
+    "http://127.0.0.1:8000/api/",
   withCredentials: true,
   headers: {
     "Content-Type": "application/json",
