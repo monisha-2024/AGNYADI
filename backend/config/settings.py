@@ -40,7 +40,9 @@ ALLOWED_HOSTS += [
     if host.strip()
 ]
 # Application definition
-
+CSRF_TRUSTED_ORIGINS = [
+    "https://agnyadi-production.up.railway.app",
+]
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
