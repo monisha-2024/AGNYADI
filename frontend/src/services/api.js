@@ -1,8 +1,12 @@
 
 import axios from "axios";
 
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL ||
+  "http://127.0.0.1:8000/api/";
+
 const API = axios.create({
-  baseURL: "http://127.0.0.1:8000/api/",
+  baseURL: API_BASE_URL,
   withCredentials: true,
   headers: {
     "Content-Type": "application/json",
@@ -44,19 +48,19 @@ API.interceptors.response.use(
   async (error) => {
     const originalRequest = error.config;
 
-   const isAdminPage =
-  window.location.pathname.startsWith("/admin") ||
-  window.location.pathname.startsWith("/secure-admin");
+    const isAdminPage =
+      window.location.pathname.startsWith("/admin") ||
+      window.location.pathname.startsWith("/secure-admin");
 
-if (
-  error.response?.status === 401 &&
-  !isAdminPage &&
-  !originalRequest?._retry &&
-  !originalRequest?.url?.includes("accounts/login/") &&
-  !originalRequest?.url?.includes("accounts/register/") &&
-  !originalRequest?.url?.includes("accounts/token/refresh/") &&
-  !originalRequest?.url?.includes("accounts/admin-session/")
-) {
+    if (
+      error.response?.status === 401 &&
+      !isAdminPage &&
+      !originalRequest?._retry &&
+      !originalRequest?.url?.includes("accounts/login/") &&
+      !originalRequest?.url?.includes("accounts/register/") &&
+      !originalRequest?.url?.includes("accounts/token/refresh/") &&
+      !originalRequest?.url?.includes("accounts/admin-session/")
+    ) {
       originalRequest._retry = true;
 
       const refreshToken = localStorage.getItem("refresh_token");
@@ -72,7 +76,7 @@ if (
         if (!refreshPromise) {
           refreshPromise = axios
             .post(
-              "http://127.0.0.1:8000/api/accounts/token/refresh/",
+              `${API_BASE_URL}accounts/token/refresh/`,
               { refresh: refreshToken }
             )
             .finally(() => {
