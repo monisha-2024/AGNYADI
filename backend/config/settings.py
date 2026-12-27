@@ -93,6 +93,7 @@ WSGI_APPLICATION = 'config.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
+
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
@@ -106,6 +107,13 @@ DATABASES = {
         },
     }
 }
+
+if os.getenv('MYSQLHOST'):
+    DATABASES['default']['PORT'] = os.getenv('MYSQLPORT', '4000')
+    DATABASES['default']['OPTIONS']['ssl'] = {
+        'ca': str(BASE_DIR / 'certs' / 'ca.pem')
+    }
+
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
 
