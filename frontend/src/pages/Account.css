@@ -1,0 +1,290 @@
+
+.account-page {
+  min-height: 100vh;
+  background: #0b0b0b;
+  color: #f4efe5;
+  font-family: inherit;
+}
+
+.account-header {
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff15;
+}
+
+.account-brand {
+  color: #f4efe5;
+  font-size: 24px;
+  letter-spacing: 4px;
+  font-weight: 600;
+}
+
+.account-brand span,
+.account-welcome h1 span {
+  color: #d6b77a;
+}
+
+.account-logout {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 20px;
+  background: transparent;
+  border: 1px solid #d6b77a;
+  color: #f4efe5;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.account-logout:hover {
+  background: #d6b77a;
+  color: #0b0b0b;
+}
+
+.account-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 55px 25px 80px;
+}
+
+.account-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #aaa49a;
+  font-size: 13px;
+  margin-bottom: 55px;
+}
+
+.account-back:hover {
+  color: #d6b77a;
+}
+
+.account-welcome p,
+.account-section-heading p {
+  color: #d6b77a;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 13px;
+}
+
+.account-welcome h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.account-welcome > span {
+  color: #aaa49a;
+  font-size: 14px;
+}
+
+.account-profile-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 30px;
+  margin: 45px 0 65px;
+  background: #141414;
+  border: 1px solid #ffffff15;
+}
+
+.account-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  background: #d6b77a18;
+  color: #d6b77a;
+  border: 1px solid #d6b77a50;
+  border-radius: 50%;
+}
+
+.account-profile-card h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.account-profile-card p {
+  color: #aaa49a;
+  font-size: 13px;
+  margin: 0 0 7px;
+}
+
+.account-profile-card small {
+  color: #d6b77a;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.account-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.account-section-heading h2 {
+  font-size: 29px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.account-section-heading > span {
+  color: #aaa49a;
+  font-size: 13px;
+}
+
+.account-empty {
+  padding: 60px 20px;
+  text-align: center;
+  background: #141414;
+  border: 1px solid #ffffff15;
+  color: #aaa49a;
+}
+
+.account-empty svg {
+  color: #d6b77a;
+}
+
+.account-empty h3 {
+  color: #f4efe5;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.account-empty p {
+  font-size: 13px;
+}
+
+.account-empty a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 13px 24px;
+  background: #d6b77a;
+  color: #0b0b0b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-orders {
+  display: grid;
+  gap: 17px;
+}
+
+.account-order-card {
+  padding: 25px;
+  background: #141414;
+  border: 1px solid #ffffff15;
+}
+
+.account-order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.account-order-top small {
+  color: #aaa49a;
+  letter-spacing: 1px;
+  font-size: 10px;
+}
+
+.account-order-top h3 {
+  margin: 9px 0;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.order-status {
+  padding: 7px 13px;
+  border: 1px solid #d6b77a70;
+  color: #d6b77a;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+.account-order-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #ffffff12;
+}
+
+.account-order-details p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #aaa49a;
+  font-size: 12px;
+}
+
+.account-order-details svg {
+  color: #d6b77a;
+  flex-shrink: 0;
+}
+
+.account-order-date {
+  color: #777;
+  font-size: 11px;
+}
+
+.account-message {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #0b0b0b;
+  color: #f4efe5;
+  padding: 25px;
+}
+
+.account-message button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #d6b77a;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 650px) {
+  .account-header {
+    padding: 0 5%;
+    height: 72px;
+  }
+
+  .account-brand {
+    font-size: 19px;
+  }
+
+  .account-container {
+    padding: 35px 18px 55px;
+  }
+
+  .account-back {
+    margin-bottom: 40px;
+  }
+
+  .account-profile-card {
+    padding: 20px;
+    margin: 35px 0 45px;
+  }
+
+  .account-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .account-order-card {
+    padding: 18px;
+  }
+
+  .account-order-details {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
